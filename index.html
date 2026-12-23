@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#172b3b">
+  <meta name="description" content="Ksenifiiil — личный архив воспоминаний.">
+  <title>Ksenifiiil — Memory Archive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Авторизация -->
+  <div id="gate" class="gate">
+    <div class="gate-box">
+      <div class="gate-eyebrow">A PRIVATE COLLECTION</div>
+      <div class="gate-brand">Ksenifiiil</div>
+      <div class="gate-line"></div>
+      <p>Некоторые вещи заслуживают того, чтобы остаться навсегда.</p>
+      <input id="gate-input" type="password" placeholder="Секретное слово" autocomplete="off">
+      <button id="gate-btn">Открыть архив <span>↗</span></button>
+      <div id="gate-err" class="gate-err"></div>
+      <div class="gate-bottom">PERSONAL MEMORY ARCHIVE · EST. 2026</div>
+    </div>
+  </div>
+
+  <!-- Основной сайт -->
+  <div id="app" class="app hidden">
+
+    <header class="hero">
+      <div class="hero-topline">
+        <span>PERSONAL ARCHIVE</span>
+        <span>№ 001 — PRIVATE COLLECTION</span>
+      </div>
+
+      <div class="hero-main">
+        <div class="hero-left">
+          <div class="hero-kicker">A COLLECTION OF MOMENTS</div>
+          <div class="hero-brand">Ksenifiiil<span class="hero-dot">.</span></div>
+          <p class="hero-sub" id="hero-sub"></p>
+        </div>
+
+        <div class="hero-description">
+          <div class="hero-description-mark">“</div>
+          <div class="hero-letter">
+            <p>Этот канал был украден, но воспоминания — нет. Я восстановил всё,
+            что ты когда-то сохранила: моменты, людей, смех, дороги, школу, институт.
+            Здесь — твоя жизнь, какой ты её оставила.</p>
+            <p class="hero-sign">— с любовью</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <span>EVERY MOMENT MATTERS</span>
+        <span class="hero-bottom-center">A LIFE IN FRAGMENTS</span>
+        <span>SCROLL TO EXPLORE ↓</span>
+      </div>
+    </header>
+
+    <main class="layout">
+
+      <aside class="calendar" id="calendar" aria-label="Календарь">
+        <div class="calendar-heading">
+          <span class="section-index">01 / TIME</span>
+          <span class="calendar-title">Хронология</span>
+        </div>
+
+        <div class="cal-years" id="cal-years"></div>
+
+        <div class="calendar-divider"></div>
+
+        <div class="calendar-month-label">МЕСЯЦ</div>
+        <div class="cal-months" id="cal-months"></div>
+
+        <div class="calendar-bottom">
+          <span>MEMORIES ARE TIMELESS</span>
+          <span>✳</span>
+        </div>
+      </aside>
+
+      <section class="content">
+
+        <div class="content-heading">
+          <div>
+            <div class="section-index">02 / COLLECTION</div>
+            <h1>Воспоминания<span>.</span></h1>
+          </div>
+          <div class="content-heading-note">
+            A PERSONAL<br>TIME CAPSULE
+          </div>
+        </div>
+
+        <nav class="toolbar">
+          <div class="toolbar-top">
+            <div class="filters">
+              <button class="chip active" data-filter="all">Все</button>
+              <button class="chip" data-filter="photo">Фотографии</button>
+              <button class="chip" data-filter="video">Видео</button>
+              <button class="chip" data-filter="voice">Голосовые</button>
+            </div>
+            <div class="toolbar-count">EXPLORE ARCHIVE</div>
+          </div>
+
+          <div class="search-row">
+            <span class="search-icon">⌕</span>
+            <input id="search" type="search" placeholder="Найти воспоминание..." autocomplete="off">
+            <button id="random-btn" title="Случайное воспоминание">↗</button>
+          </div>
+        </nav>
+
+        <div class="feed-wrapper">
+          <div class="feed-label">
+            <span>THE ARCHIVE</span>
+            <span>MEMORY COLLECTION</span>
+          </div>
+          <main id="feed" class="feed"></main>
+        </div>
+
+        <footer class="foot">
+          <button id="to-top" class="to-top">↑ <span>В начало</span></button>
+          <div class="foot-center">SOME MOMENTS NEVER FADE.</div>
+          <button id="to-bottom" class="to-top"><span>В конец</span> ↓</button>
+        </footer>
+
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>Ksenifiiil<span>.</span></div>
+      <span>A PRIVATE COLLECTION OF MEMORIES</span>
+      <span>MADE WITH LOVE ♡</span>
+    </footer>
+
+  </div>
+
+  <!-- Лайтбокс -->
+  <div id="lightbox" class="lightbox hidden">
+    <button class="lb-close" id="lb-close">✕</button>
+    <div class="lb-content" id="lb-content"></div>
+    <button class="lb-prev" id="lb-prev">‹</button>
+    <button class="lb-next" id="lb-next">›</button>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
